@@ -21,11 +21,23 @@ export default function App() {
 
   useEffect(() => {
     if (loading) return;
+
     const hash = window.location.hash;
-    if (hash) {
-      const id = setTimeout(() => scrollToSection(hash), 100);
-      return () => clearTimeout(id);
+    let timer;
+    if (hash && hash !== "#") {
+      timer = setTimeout(() => scrollToSection(hash), 100);
     }
+
+    const onHashChange = () => {
+      const newHash = window.location.hash;
+      if (newHash && newHash !== "#") scrollToSection(newHash);
+    };
+
+    window.addEventListener("hashchange", onHashChange);
+    return () => {
+      if (timer) clearTimeout(timer);
+      window.removeEventListener("hashchange", onHashChange);
+    };
   }, [loading]);
 
   return (

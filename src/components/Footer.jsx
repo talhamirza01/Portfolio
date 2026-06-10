@@ -73,11 +73,6 @@ export default function Footer() {
 
         <div className="container-custom mt-12 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-[var(--text-muted)]">
           <p>© {year} {SITE_CONFIG.name}. All rights reserved.</p>
-          <p className="flex items-center gap-1.5">
-            Built with <span className="text-indigo-400 font-medium">React.js</span> &{' '}
-            <span className="text-cyan-400 font-medium">Tailwind CSS</span>
-            <Heart size={14} className="text-pink-500 fill-pink-500 ml-1" />
-          </p>
         </div>
       </div>
     </footer>

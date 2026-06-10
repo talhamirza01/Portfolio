@@ -61,7 +61,7 @@ export default function About() {
             <p>
               I&apos;m{" "}
               <strong className="text-[var(--text-main)]">
-                Muhammad Talha
+                Talha Saleem
               </strong>
               , a passionate{" "}
               <strong className="text-indigo-400">Full Stack Developer</strong>{" "}

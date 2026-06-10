@@ -9,7 +9,7 @@ export default function LoadingScreen() {
         <div className="absolute inset-0 rounded-full border-2 border-transparent border-t-indigo-500 border-r-cyan-500" />
         <div className="absolute inset-2 rounded-full border-2 border-transparent border-b-pink-500 border-l-indigo-500" />
       </div>
-      <p className="mt-6 font-display text-lg gradient-text font-semibold">Muhammad Talha</p>
+      <p className="mt-6 font-display text-lg gradient-text font-semibold">Talha Saleem</p>
       <p className="mt-2 text-sm text-slate-500">Loading portfolio...</p>
     </div>
   );

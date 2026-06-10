@@ -1,13 +1,13 @@
 export const SITE_CONFIG = {
-  name: "Muhammad Talha",
+  name: "Talha Saleem",
   title: "Full Stack Developer",
   email: "muhammadtalha0201@gmail.com",
   location: "Pakistan",
   github: "https://github.com/talhamirza01",
   linkedin: "https://www.linkedin.com/in/muhammad-talha-a32815363",
   fiverr: "https://fiverr.com/muhammadtalha",
-  cvUrl: "/Talha_Saleem_Resume.png",
-  cvFileName: "Talha_Saleem_Resume.png",
+  cvUrl: "/Talha_Saleem_Resume.jpg",
+  cvFileName: "Talha_Saleem_Resume.jpg",
   githubUsername: import.meta.env.VITE_GITHUB_USERNAME || "muhammadtalha",
 };
 

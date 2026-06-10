@@ -16,7 +16,6 @@ export default function Home() {
       <About />
       <Skills />
       <Experience />
-      <Projects />
       <Services />
       <Testimonials />
       <TechMarquee />
